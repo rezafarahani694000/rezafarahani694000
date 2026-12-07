@@ -1,16 +1,29 @@
-## Hi there 👋
+Hello, I’m Reza Farahani 😍
 
-<!--
-**rezafarahani694000/rezafarahani694000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me 💕
 
-Here are some ideas to get you started:
+I am an Artificial Intelligence student.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Education 🧑‍🎓
+
+M.Sc. in Artificial Intelligence (In progress) B.Sc. in Software Engineering
+
+Skills 🖥️
+
+Programming: Python
+
+Research Interests
+
+🤖 Artificial Intelligence
+
+😁 I am currently working on a Python project (and more)
+
+🤞 I am learning about artificial intelligence
+
+😢 I need some help to make my project as good as it can be
+
+My Projects ⚙️ Face Recognition
+
+Contact ☎️
+
+GitHub: Rezafarahani694000
